@@ -1,4 +1,4 @@
-// ID: ext_mangasusu
+// ID: ext_mangasusuku
 // NAME: Mangasusu
 // TYPE: comic
 // VERSION: 1.0.0
